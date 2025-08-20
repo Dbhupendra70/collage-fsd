@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Register</title>
+</head>
+<body>
+  <h1>Register</h1>
+
+  <form method="post" action="register.js" autocomplete="on">
+    <label for="name">Full Name</label><br />
+    <input id="name" name="name" type="text" required /><br /><br />
+
+    <label for="email">Email</label><br />
+    <input id="email" name="email" type="email" required /><br /><br />
+
+    <label for="password">Password</label><br />
+    <input id="password" name="password" type="password" required minlength="6" /><br /><br />
+    <input  type="submit"  /><br /><br />
+    <button type="submit">Create account</button>
+  </form>
+
+  <p>
+    Already have an account?
+    <a href="./login.html">Back to login</a>
+  </p>
+</body>
+</html>
